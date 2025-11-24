@@ -1,0 +1,8 @@
+numpy
+matplotlib
+seaborn
+gym==0.21.0
+imageio
+opencv-python
+streamlit
+tensorflow==2.12.0
